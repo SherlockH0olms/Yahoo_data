@@ -1,0 +1,30 @@
+{
+  "name": "yahoo-breach-simulator",
+  "version": "1.0.0",
+  "description": "Yahoo Data Breach Educational Simulation Platform - Professional Grade",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build:css": "npx tailwindcss -i ./src/input.css -o ./css/styles.css --minify"
+  },
+  "keywords": [
+    "cybersecurity",
+    "education",
+    "simulation",
+    "yahoo",
+    "data-breach"
+  ],
+  "author": "Educational Project",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.2",
+    "cors": "^2.8.5",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.0"
+  }
+}
